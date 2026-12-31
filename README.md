@@ -10,10 +10,12 @@
 
 ## 功能介绍
 
+![貔小貅在 Windows 桌面上](media/overview.webp)
+
 <table>
 <tr>
 <td width="50%"><img src="media/menu.webp" alt="快捷菜单"><br><b>快捷菜单</b><br>单击貔小貅展开菜单，打开常用的网页或软件。菜单最多放 16 项，图标和排列顺序都可以修改。</td>
-<td width="50%"><img src="media/translate.webp" alt="翻译助手"><br><b>翻译助手</b><br>选中文字后按 <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Q</kbd>，译文会显示在翻译窗口里。支持在线模型和本机模型，在线模型需要填写自己的 API Key。</td>
+<td width="50%"><img src="media/translate.webp" alt="翻译助手"><br><b>翻译助手</b><br>从菜单打开翻译窗口，输入文字即可翻译。选中文字后按 <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Q</kbd>，可以直接得到译文。支持在线模型和本机模型，在线模型需要填写自己的 API Key。</td>
 </tr>
 <tr>
 <td><img src="media/weather.webp" alt="日期天气"><br><b>日期天气</b><br>鼠标停在貔小貅上，会显示当前时间和所在城市的天气。</td>
@@ -29,7 +31,7 @@
 </tr>
 </table>
 
-以上动图截取自宣传片，实际界面请参考软件截图。
+动图录制于 Windows 11，翻译演示使用预设译文。
 
 ## 软件截图
 
