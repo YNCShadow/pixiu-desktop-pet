@@ -1,10 +1,10 @@
 # 貔小貅Xiu 桌面宠物
 
-![貔小貅Xiu 桌面宠物封面](media/cover.jpg)
+[![在 B 站观看貔小貅Xiu 宣传片](media/cover.jpg)](https://www.bilibili.com/video/BV1HX2bzpE9e/)
 
 貔小貅Xiu 是一款 Windows 桌面宠物。它停留在桌面最上层，会回应鼠标的点击和拖动，同时提供快捷菜单与翻译助手。
 
-**[▶ 观看宣传片](media/pixiu-film-silent.mp4)**
+**[▶ 在 B 站观看宣传片](https://www.bilibili.com/video/BV1HX2bzpE9e/)**
 
 形象版权归 [貔小貅Xiu](https://space.bilibili.com/3493141164329470) 所有。
 
